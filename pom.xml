@@ -21,15 +21,15 @@
     </licenses>
 
     <scm>
-        <connection>scm:git:git://github.com/equipemistercontador/pj-sdk-java.git</connection>
-        <developerConnection>scm:git:ssh://github.com:equipemistercontador/pj-sdk-java.git</developerConnection>
-        <url>https://github.com/equipemistercontador/pj-sdk-java</url>
+        <connection>scm:git:git://github.com/ContaAzul/mrc-pj-sdk-java.git</connection>
+        <developerConnection>scm:git:ssh://github.com:ContaAzul/mrc-pj-sdk-java.git</developerConnection>
+        <url>https://github.com/ContaAzul/mrc-pj-sdk-java</url>
     </scm>
     <distributionManagement>
         <repository>
             <id>github</id>
             <name>GitHub Packages</name>
-            <url>https://maven.pkg.github.com/equipemistercontador/pj-sdk-java</url>
+            <url>https://maven.pkg.github.com/ContaAzul/mrc-pj-sdk-java</url>
         </repository>
     </distributionManagement>
     <dependencies>
