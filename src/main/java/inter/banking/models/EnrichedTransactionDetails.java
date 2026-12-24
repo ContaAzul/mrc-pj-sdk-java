@@ -11,6 +11,8 @@ import lombok.Setter;
 import lombok.ToString;
 import lombok.experimental.SuperBuilder;
 
+import java.util.List;
+
 /**
  * Represents detailed information about an enriched financial transaction.
  * <p>
@@ -39,6 +41,12 @@ public class EnrichedTransactionDetails extends AbstractModel {
      */
     @JsonProperty("tipoDetalhe")
     private String detailType;
+
+    /**
+     * The refunds related to the transaction.
+     */
+    @JsonProperty("devolucoes")
+    private List<Devolucao> devolucoes;
 
     /**
      * Constructs a new EnrichedTransactionDetails with the specified detail type.
