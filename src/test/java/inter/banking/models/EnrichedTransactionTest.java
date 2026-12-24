@@ -202,7 +202,7 @@ public class EnrichedTransactionTest {
         assertTrue("toString should contain value", toStringResult.contains("value=1000"));
         assertTrue("toString should contain title", toStringResult.contains("title=Salary"));
         assertTrue("toString should contain description", toStringResult.contains("description=Monthly salary"));
-        assertTrue("toString should contain details", toStringResult.contains("details=EnrichedTransactionDetails(super=AbstractModel[], detailType=DetailType)"));
+        assertTrue("toString should contain details", toStringResult.contains("details=EnrichedTransactionDetails(super=AbstractModel[], detailType=DetailType, devolucoes=null)"));
         assertTrue("toString should contain additional fields", toStringResult.contains("[customField1=value1, customField2=value2]"));
     }
 
